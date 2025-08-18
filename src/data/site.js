@@ -38,7 +38,7 @@ const site = {
       ]
     },
     {
-      company: "Self-employed",
+      company: "Misto Cell",
       role: "Cellphone Repair & Maintenance",
       start: "2014",
       end: "2022-01",
