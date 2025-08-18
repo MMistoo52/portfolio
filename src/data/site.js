@@ -60,8 +60,8 @@ const site = {
     {
       school: "University of Damascus",
       credential: "Diploma in English Literature",
-      start: "2009",
-      end: "2015",
+      start: "Sep-2009",
+      end: "June-2015",
       details: []
     },
     {
