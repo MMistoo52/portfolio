@@ -25,10 +25,8 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
-      # Configure Pages (required for the new deployment flow)
       - name: Setup Pages
         uses: actions/configure-pages@v5
-      # Upload the build output
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
