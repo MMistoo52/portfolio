@@ -53,8 +53,8 @@ const site = {
     {
       school: "Robertson College, Winnipeg",
       credential: "Diploma in Full-Stack Web Development",
-      start: "2023",
-      end: "2024",
+      start: "2024",
+      end: "2025",
       details: ["Focused on web development, databases, and responsive applications."]
     },
     {
