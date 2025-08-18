@@ -53,29 +53,29 @@ const site = {
     {
       school: "Robertson College, Winnipeg",
       credential: "Diploma in Full-Stack Web Development",
-      start: "2024",
-      end: "2025",
+      start: "2024", //2024
+      end: "2025",  //2025
       details: ["Focused on web development, databases, and responsive applications."]
     },
     {
       school: "University of Damascus",
       credential: "Diploma in English Literature",
-      start: "Sep-2009",
-      end: "June-2015",
+      start: "Sep-2009 //2009
+      end: "June-2015", //2015
       details: []
     },
     {
       school: "University of Aleppo",
       credential: "Diploma in Kurdish Literature (incomplete)",
-      start: "2009",
-      end: "2013",
+      start: "2009", // 2009
+      end: "2013", // 2012
       details: []
     },
     {
       school: "Jaladat Baderkhan Institute",
       credential: "Diploma in Kurdish Literature",
-      start: "2007",
-      end: "2009",
+      start: "2007", //2007
+      end: "2009",   //2009
       details: []
     }
   ]
